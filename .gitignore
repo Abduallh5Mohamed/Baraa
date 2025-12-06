@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.iso
+
+# CSV and data files over 100MB
+cv/cv/dataa.csv
+model matching/dataa.zip
+ml-service/.venv/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Python
+*.pyo
+*.pyd
+.pytest_cache/
+htmlcov/
+
+# Node
+.next/
+out/
+.nuxt/
+
+# Vite
+.vite/
